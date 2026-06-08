@@ -1,8 +1,8 @@
 name: Tamil Panchangam WhatsApp Reminder
 
 on:
-  schedule:
-    - cron: '0 6 * * *'  # Runs daily at 06:00 UTC (7:00 AM BST / 6:00 AM GMT)
+  # schedule:
+  #   - cron: '0 6 * * *'  # Runs daily at 06:00 UTC (7:00 AM BST / 6:00 AM GMT)
   workflow_dispatch:      # Allows manual trigger from the GitHub UI
 
 jobs:
