@@ -3,7 +3,7 @@ import os
 import json
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
@@ -193,8 +193,6 @@ def push_events(dry_run=False):
     print(f"\nCompleted! Pushed: {inserted_count}, Skipped (Duplicates): {skipped_count}", flush=True)
 
 if __name__ == '__main__':
-    from datetime import timedelta
-    
     dry_run = '--dry-run' in sys.argv
     if dry_run:
         print("=== DRY RUN MODE ===")

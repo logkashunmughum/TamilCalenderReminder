@@ -258,6 +258,17 @@ def fetch_all_events(year, geoname_id="2964574"):
     except Exception as e:
         print(f"Error loading Chandrashtama: {e}", file=sys.stderr)
         
+    # 6. Sashti (Skanda Sashti) dates
+    print(f"Fetching Sashti dates for year {year}...", flush=True)
+    try:
+        url = f"https://www.drikpanchang.com/vrats/skanda-sashti-dates.html?geoname-id={geoname_id}&year={year}"
+        html = fetch_html(url)
+        sashti_events = parse_vrat_page(html, "Sashti")
+        all_events.extend(sashti_events)
+        print(f"Loaded {len(sashti_events)} Sashti events.", flush=True)
+    except Exception as e:
+        print(f"Error loading Sashti: {e}", file=sys.stderr)
+        
     # De-duplicate events by (date, name)
     unique_events = {}
     for ev in all_events:

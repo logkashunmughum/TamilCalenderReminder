@@ -120,6 +120,17 @@
     "significance": "based on Tamil calendar"
   },
   {
+    "date": "2026-01-24",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Magha, Shukla Shashthi",
+      "begins": "08:16 PM , Jan 23",
+      "ends": "07:09 PM , Jan 24"
+    },
+    "significance": "Magha, Shukla Shashthi"
+  },
+  {
     "date": "2026-01-25",
     "name": "Ratha Sapthami",
     "category": "Tamil Festival",
@@ -291,6 +302,17 @@
     "significance": "Phalguna, Krishna Amavasya"
   },
   {
+    "date": "2026-02-22",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Phalguna, Shukla Shashthi",
+      "begins": "05:39 AM , Feb 22",
+      "ends": "03:39 AM , Feb 23"
+    },
+    "significance": "Phalguna, Shukla Shashthi"
+  },
+  {
     "date": "2026-02-27",
     "name": "Amalaki Ekadashi",
     "category": "Ekadashi",
@@ -427,6 +449,17 @@
     "category": "Tamil Festival",
     "timings": {},
     "significance": "Chaitra, Shukla Pirathamai"
+  },
+  {
+    "date": "2026-03-23",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Chaitra, Shukla Shashthi",
+      "begins": "01:08 PM , Mar 23",
+      "ends": "10:37 AM , Mar 24"
+    },
+    "significance": "Chaitra, Shukla Shashthi"
   },
   {
     "date": "2026-03-26",
@@ -574,6 +607,17 @@
     "significance": "based on Solar calendar"
   },
   {
+    "date": "2026-04-22",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Vaishakha, Shukla Shashthi",
+      "begins": "08:49 PM , Apr 21",
+      "ends": "06:19 PM , Apr 22"
+    },
+    "significance": "Vaishakha, Shukla Shashthi"
+  },
+  {
     "date": "2026-04-27",
     "name": "Mohini Ekadashi",
     "category": "Ekadashi",
@@ -692,6 +736,17 @@
       "ends": "09:00 PM , May 16"
     },
     "significance": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-05-21",
+    "name": "Adhika Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Jyeshtha, Shukla Shashthi",
+      "begins": "03:56 AM , May 21",
+      "ends": "01:54 AM , May 22"
+    },
+    "significance": "Jyeshtha, Shukla Shashthi"
   },
   {
     "date": "2026-05-26",
@@ -814,6 +869,17 @@
     "significance": "Jyeshtha, Krishna Amavasya"
   },
   {
+    "date": "2026-06-19",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Jyeshtha, Shukla Shashthi",
+      "begins": "12:29 PM , Jun 19",
+      "ends": "11:16 AM , Jun 20"
+    },
+    "significance": "Jyeshtha, Shukla Shashthi"
+  },
+  {
     "date": "2026-06-25",
     "name": "Nirjala Ekadashi",
     "category": "Ekadashi",
@@ -908,6 +974,17 @@
       "ends": "10:42 AM , Jul 14"
     },
     "significance": "Ashadha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-07-19",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Ashadha, Shukla Shashthi",
+      "begins": "11:12 PM , Jul 18",
+      "ends": "10:59 PM , Jul 19"
+    },
+    "significance": "Ashadha, Shukla Shashthi"
   },
   {
     "date": "2026-07-23",
@@ -1076,6 +1153,17 @@
     "category": "Tamil Festival",
     "timings": {},
     "significance": "Shravana, Shukla Panjami"
+  },
+  {
+    "date": "2026-08-17",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Shravana, Shukla Shashthi",
+      "begins": "12:30 PM , Aug 17",
+      "ends": "01:20 PM , Aug 18"
+    },
+    "significance": "Shravana, Shukla Shashthi"
   },
   {
     "date": "2026-08-19",
@@ -1281,6 +1369,17 @@
     "significance": "Avoid starting new ventures, travel or major decisions. Moon in Scorpio (Vrishchika) all day."
   },
   {
+    "date": "2026-09-16",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Bhadrapada, Shukla Shashthi",
+      "begins": "04:29 AM , Sep 16",
+      "ends": "06:17 AM , Sep 17"
+    },
+    "significance": "Bhadrapada, Shukla Shashthi"
+  },
+  {
     "date": "2026-09-17",
     "name": "Chandrashtama",
     "category": "Chandrashtama",
@@ -1434,6 +1533,17 @@
       "details": "Moon transits out of Scorpio (Vrishchika) at 26:17+"
     },
     "significance": "Avoid starting new ventures, travel or major decisions. Moon transits out of Scorpio (Vrishchika) at 26:17+."
+  },
+  {
+    "date": "2026-10-16",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Ashwina, Shukla Shashthi",
+      "begins": "10:55 PM , Oct 15",
+      "ends": "01:24 AM , Oct 17"
+    },
+    "significance": "Ashwina, Shukla Shashthi"
   },
   {
     "date": "2026-10-19",
@@ -1603,10 +1713,25 @@
   },
   {
     "date": "2026-11-15",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Kartika, Shukla Shashthi",
+      "begins": "05:53 PM , Nov 14",
+      "ends": "08:30 PM , Nov 15"
+    },
+    "significance": "Kartika, Shukla Shashthi"
+  },
+  {
+    "date": "2026-11-15",
     "name": "Soora Samharam",
-    "category": "Tamil Festival",
-    "timings": {},
-    "significance": "Kartika, Shukla Shasti"
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Kartika, Shukla Shashthi",
+      "begins": "05:53 PM , Nov 14",
+      "ends": "08:30 PM , Nov 15"
+    },
+    "significance": "Kartika, Shukla Shashthi"
   },
   {
     "date": "2026-11-20",
@@ -1734,10 +1859,25 @@
   },
   {
     "date": "2026-12-14",
+    "name": "Skanda Sashti",
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Margashirsha, Shukla Shashthi",
+      "begins": "01:45 PM , Dec 14",
+      "ends": "03:49 PM , Dec 15"
+    },
+    "significance": "Margashirsha, Shukla Shashthi"
+  },
+  {
+    "date": "2026-12-14",
     "name": "Subrahmanya Sashti",
-    "category": "Tamil Festival",
-    "timings": {},
-    "significance": "Margashirsha, Shukla Shasti"
+    "category": "Sashti",
+    "timings": {
+      "tithi": "Margashirsha, Shukla Shashthi",
+      "begins": "01:45 PM , Dec 14",
+      "ends": "03:49 PM , Dec 15"
+    },
+    "significance": "Margashirsha, Shukla Shashthi"
   },
   {
     "date": "2026-12-20",
