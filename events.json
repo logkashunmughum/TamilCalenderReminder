@@ -1,0 +1,1323 @@
+[
+  {
+    "date": "2026-01-03",
+    "name": "Arudra Darshan",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Tamil calendar"
+  },
+  {
+    "date": "2026-01-03",
+    "name": "Pausha Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Pausha, Shukla Purnima",
+      "begins": "01:23 PM , Jan 02",
+      "ends": "10:02 AM , Jan 03"
+    },
+    "significance": "Pausha, Shukla Purnima"
+  },
+  {
+    "date": "2026-01-03",
+    "name": "Pausha Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Pausha, Shukla Purnima",
+      "begins": "01:23 PM , Jan 02",
+      "ends": "10:02 AM , Jan 03"
+    },
+    "significance": "Pausha, Shukla Purnima"
+  },
+  {
+    "date": "2026-01-13",
+    "name": "Bhogi Pandigai",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-01-14",
+    "name": "Pongal",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "on Makara Sankranti day"
+  },
+  {
+    "date": "2026-01-14",
+    "name": "Shattila Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Magha, Krishna Ekadashi",
+      "begins": "09:47 AM , Jan 13",
+      "ends": "12:22 PM , Jan 14"
+    },
+    "significance": "Magha, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-01-15",
+    "name": "Mattu Pongal",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-01-18",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Magha, Krishna Amavasya",
+      "begins": "06:33 PM , Jan 17",
+      "ends": "07:51 PM , Jan 18"
+    },
+    "significance": "Magha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-01-18",
+    "name": "Magha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Magha, Krishna Amavasya",
+      "begins": "06:33 PM , Jan 17",
+      "ends": "07:51 PM , Jan 18"
+    },
+    "significance": "Magha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-01-18",
+    "name": "Thai Amavasai",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Tamil calendar"
+  },
+  {
+    "date": "2026-01-25",
+    "name": "Ratha Sapthami",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Magha, Shukla Sapthami"
+  },
+  {
+    "date": "2026-01-28",
+    "name": "Gauna Jaya Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Magha, Shukla Ekadashi",
+      "begins": "11:05 AM , Jan 28",
+      "ends": "08:25 AM , Jan 29"
+    },
+    "significance": "Magha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-01-28",
+    "name": "Jaya Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Magha, Shukla Ekadashi",
+      "begins": "11:05 AM , Jan 28",
+      "ends": "08:25 AM , Jan 29"
+    },
+    "significance": "Magha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-01-28",
+    "name": "Trisparsha Mahadwadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Magha, Shukla Ekadashi",
+      "begins": "11:05 AM , Jan 28",
+      "ends": "08:25 AM , Jan 29"
+    },
+    "significance": "Magha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-01-28",
+    "name": "Vaishnava Jaya Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Magha, Shukla Ekadashi",
+      "begins": "11:05 AM , Jan 28",
+      "ends": "08:25 AM , Jan 29"
+    },
+    "significance": "Magha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-02-01",
+    "name": "Magha Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Magha, Shukla Purnima",
+      "begins": "12:22 AM , Feb 01",
+      "ends": "10:08 PM , Feb 01"
+    },
+    "significance": "Magha, Shukla Purnima"
+  },
+  {
+    "date": "2026-02-01",
+    "name": "Magha Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Magha, Shukla Purnima",
+      "begins": "12:22 AM , Feb 01",
+      "ends": "10:08 PM , Feb 01"
+    },
+    "significance": "Magha, Shukla Purnima"
+  },
+  {
+    "date": "2026-02-01",
+    "name": "Thai Pusam",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Tamil calendar"
+  },
+  {
+    "date": "2026-02-13",
+    "name": "Unmilini Mahadwadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Phalguna, Krishna Ekadashi",
+      "begins": "06:52 AM , Feb 12",
+      "ends": "08:55 AM , Feb 13"
+    },
+    "significance": "Phalguna, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-02-13",
+    "name": "Vijaya Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Phalguna, Krishna Ekadashi",
+      "begins": "06:52 AM , Feb 12",
+      "ends": "08:55 AM , Feb 13"
+    },
+    "significance": "Phalguna, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-02-15",
+    "name": "Shivaratri",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Magha, Krishna Sathuradasi"
+  },
+  {
+    "date": "2026-02-16",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Phalguna, Krishna Amavasya",
+      "begins": "12:04 PM , Feb 16",
+      "ends": "12:00 PM , Feb 17"
+    },
+    "significance": "Phalguna, Krishna Amavasya"
+  },
+  {
+    "date": "2026-02-17",
+    "name": "Phalguna Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Phalguna, Krishna Amavasya",
+      "begins": "12:04 PM , Feb 16",
+      "ends": "12:00 PM , Feb 17"
+    },
+    "significance": "Phalguna, Krishna Amavasya"
+  },
+  {
+    "date": "2026-02-27",
+    "name": "Amalaki Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Phalguna, Shukla Ekadashi",
+      "begins": "07:03 PM , Feb 26",
+      "ends": "05:02 PM , Feb 27"
+    },
+    "significance": "Phalguna, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-03-02",
+    "name": "Masi Magam",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Tamil calendar"
+  },
+  {
+    "date": "2026-03-02",
+    "name": "Phalguna Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Phalguna, Shukla Purnima",
+      "begins": "12:25 PM , Mar 02",
+      "ends": "11:37 AM , Mar 03"
+    },
+    "significance": "Phalguna, Shukla Purnima"
+  },
+  {
+    "date": "2026-03-03",
+    "name": "Phalguna Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Phalguna, Shukla Purnima",
+      "begins": "12:25 PM , Mar 02",
+      "ends": "11:37 AM , Mar 03"
+    },
+    "significance": "Phalguna, Shukla Purnima"
+  },
+  {
+    "date": "2026-03-14",
+    "name": "Karadaiyan Nombu",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Tamil calendar"
+  },
+  {
+    "date": "2026-03-14",
+    "name": "Papamochani Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Chaitra, Krishna Ekadashi",
+      "begins": "02:40 AM , Mar 14",
+      "ends": "03:46 AM , Mar 15"
+    },
+    "significance": "Chaitra, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-03-14",
+    "name": "Vijaya Mahadwadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Chaitra, Krishna Ekadashi",
+      "begins": "02:40 AM , Mar 14",
+      "ends": "03:46 AM , Mar 15"
+    },
+    "significance": "Chaitra, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-03-18",
+    "name": "Chaitra Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Chaitra, Krishna Amavasya",
+      "begins": "02:55 AM , Mar 18",
+      "ends": "01:22 AM , Mar 19"
+    },
+    "significance": "Chaitra, Krishna Amavasya"
+  },
+  {
+    "date": "2026-03-18",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Chaitra, Krishna Amavasya",
+      "begins": "02:55 AM , Mar 18",
+      "ends": "01:22 AM , Mar 19"
+    },
+    "significance": "Chaitra, Krishna Amavasya"
+  },
+  {
+    "date": "2026-03-19",
+    "name": "Ugadi - Telugu New Year",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Chaitra, Shukla Pirathamai"
+  },
+  {
+    "date": "2026-03-26",
+    "name": "Rama Navami",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Chaitra, Shukla Navami"
+  },
+  {
+    "date": "2026-03-28",
+    "name": "Kamada Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Chaitra, Shukla Ekadashi",
+      "begins": "03:15 AM , Mar 28",
+      "ends": "03:16 AM , Mar 29"
+    },
+    "significance": "Chaitra, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-04-01",
+    "name": "Chaitra Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Chaitra, Shukla Purnima",
+      "begins": "02:36 AM , Apr 01",
+      "ends": "03:11 AM , Apr 02"
+    },
+    "significance": "Chaitra, Shukla Purnima"
+  },
+  {
+    "date": "2026-04-01",
+    "name": "Chaitra Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Chaitra, Shukla Purnima",
+      "begins": "02:36 AM , Apr 01",
+      "ends": "03:11 AM , Apr 02"
+    },
+    "significance": "Chaitra, Shukla Purnima"
+  },
+  {
+    "date": "2026-04-01",
+    "name": "Panguni Uthiram",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Uthiram Nakshatram in Panguni month"
+  },
+  {
+    "date": "2026-04-13",
+    "name": "Varuthini Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Vaishakha, Krishna Ekadashi",
+      "begins": "08:46 PM , Apr 12",
+      "ends": "08:38 PM , Apr 13"
+    },
+    "significance": "Vaishakha, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-04-14",
+    "name": "Puthandu",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-04-14",
+    "name": "Vishu",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-04-16",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Vaishakha, Krishna Amavasya",
+      "begins": "03:41 PM , Apr 16",
+      "ends": "12:51 PM , Apr 17"
+    },
+    "significance": "Vaishakha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-04-17",
+    "name": "Vaishakha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Vaishakha, Krishna Amavasya",
+      "begins": "03:41 PM , Apr 16",
+      "ends": "12:51 PM , Apr 17"
+    },
+    "significance": "Vaishakha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-04-19",
+    "name": "Akshaya Thiruthiyai",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Vaishakha, Shukla Thiruthiyai"
+  },
+  {
+    "date": "2026-04-21",
+    "name": "Sankara Jayanthi",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Vaishakha, Shukla Panjami"
+  },
+  {
+    "date": "2026-04-22",
+    "name": "Ramanuja Jayanthi",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-04-27",
+    "name": "Mohini Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Vaishakha, Shukla Ekadashi",
+      "begins": "01:36 PM , Apr 26",
+      "ends": "01:45 PM , Apr 27"
+    },
+    "significance": "Vaishakha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-05-01",
+    "name": "Chitra Pournami",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-05-01",
+    "name": "Vaishakha Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Vaishakha, Shukla Purnima",
+      "begins": "04:42 PM , Apr 30",
+      "ends": "06:22 PM , May 01"
+    },
+    "significance": "Vaishakha, Shukla Purnima"
+  },
+  {
+    "date": "2026-05-01",
+    "name": "Vaishakha Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Vaishakha, Shukla Purnima",
+      "begins": "04:42 PM , Apr 30",
+      "ends": "06:22 PM , May 01"
+    },
+    "significance": "Vaishakha, Shukla Purnima"
+  },
+  {
+    "date": "2026-05-04",
+    "name": "Agni Nakshatram Begins",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-05-13",
+    "name": "Apara Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Jyeshtha, Krishna Ekadashi",
+      "begins": "10:22 AM , May 12",
+      "ends": "08:59 AM , May 13"
+    },
+    "significance": "Jyeshtha, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-05-16",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Jyeshtha, Krishna Amavasya",
+      "begins": "12:41 AM , May 16",
+      "ends": "09:00 PM , May 16"
+    },
+    "significance": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-05-16",
+    "name": "Jyeshtha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Jyeshtha, Krishna Amavasya",
+      "begins": "12:41 AM , May 16",
+      "ends": "09:00 PM , May 16"
+    },
+    "significance": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-05-26",
+    "name": "Padmini Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Jyeshtha, Shukla Ekadashi",
+      "begins": "12:40 AM , May 26",
+      "ends": "01:51 AM , May 27"
+    },
+    "significance": "Jyeshtha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-05-28",
+    "name": "Agni Nakshatram Ends",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-05-30",
+    "name": "Adhika Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Jyeshtha, Shukla Purnima",
+      "begins": "07:27 AM , May 30",
+      "ends": "09:44 AM , May 31"
+    },
+    "significance": "Jyeshtha, Shukla Purnima"
+  },
+  {
+    "date": "2026-05-30",
+    "name": "Vaikasi Visakam",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Vrishabha Masam, Vishakha Nakshatra"
+  },
+  {
+    "date": "2026-05-31",
+    "name": "Jyeshtha Adhika Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Jyeshtha, Shukla Purnima",
+      "begins": "07:27 AM , May 30",
+      "ends": "09:44 AM , May 31"
+    },
+    "significance": "Jyeshtha, Shukla Purnima"
+  },
+  {
+    "date": "2026-06-11",
+    "name": "Parama Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Jyeshtha, Krishna Ekadashi",
+      "begins": "08:27 PM , Jun 10",
+      "ends": "06:06 PM , Jun 11"
+    },
+    "significance": "Jyeshtha, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-06-14",
+    "name": "Adhika Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Jyeshtha, Krishna Amavasya",
+      "begins": "07:49 AM , Jun 14",
+      "ends": "03:53 AM , Jun 15"
+    },
+    "significance": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-06-14",
+    "name": "Jyeshtha Adhika Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Jyeshtha, Krishna Amavasya",
+      "begins": "07:49 AM , Jun 14",
+      "ends": "03:53 AM , Jun 15"
+    },
+    "significance": "Jyeshtha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-06-25",
+    "name": "Nirjala Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Jyeshtha, Shukla Ekadashi",
+      "begins": "01:42 PM , Jun 24",
+      "ends": "03:39 PM , Jun 25"
+    },
+    "significance": "Jyeshtha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-06-29",
+    "name": "Jyeshtha Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Jyeshtha, Shukla Purnima",
+      "begins": "10:36 PM , Jun 28",
+      "ends": "12:56 AM , Jun 30"
+    },
+    "significance": "Jyeshtha, Shukla Purnima"
+  },
+  {
+    "date": "2026-06-29",
+    "name": "Jyeshtha Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Jyeshtha, Shukla Purnima",
+      "begins": "10:36 PM , Jun 28",
+      "ends": "12:56 AM , Jun 30"
+    },
+    "significance": "Jyeshtha, Shukla Purnima"
+  },
+  {
+    "date": "2026-07-10",
+    "name": "Yogini Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Ashadha, Krishna Ekadashi",
+      "begins": "03:46 AM , Jul 10",
+      "ends": "12:52 AM , Jul 11"
+    },
+    "significance": "Ashadha, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-07-13",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Ashadha, Krishna Amavasya",
+      "begins": "02:19 PM , Jul 13",
+      "ends": "10:42 AM , Jul 14"
+    },
+    "significance": "Ashadha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-07-14",
+    "name": "Ashadha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Ashadha, Krishna Amavasya",
+      "begins": "02:19 PM , Jul 13",
+      "ends": "10:42 AM , Jul 14"
+    },
+    "significance": "Ashadha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-07-25",
+    "name": "Devshayani Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Ashadha, Shukla Ekadashi",
+      "begins": "04:42 AM , Jul 24",
+      "ends": "07:04 AM , Jul 25"
+    },
+    "significance": "Ashadha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-07-25",
+    "name": "Unmilini Mahadwadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Ashadha, Shukla Ekadashi",
+      "begins": "04:42 AM , Jul 24",
+      "ends": "07:04 AM , Jul 25"
+    },
+    "significance": "Ashadha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-07-28",
+    "name": "Ashadha Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Ashadha, Shukla Purnima",
+      "begins": "01:48 PM , Jul 28",
+      "ends": "03:35 PM , Jul 29"
+    },
+    "significance": "Ashadha, Shukla Purnima"
+  },
+  {
+    "date": "2026-07-29",
+    "name": "Ashadha Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Ashadha, Shukla Purnima",
+      "begins": "01:48 PM , Jul 28",
+      "ends": "03:35 PM , Jul 29"
+    },
+    "significance": "Ashadha, Shukla Purnima"
+  },
+  {
+    "date": "2026-08-02",
+    "name": "Aadi Perukku",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "18th day of Tamil Aadi Masam"
+  },
+  {
+    "date": "2026-08-08",
+    "name": "Gauna Kamika Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Shravana, Krishna Ekadashi",
+      "begins": "09:29 AM , Aug 08",
+      "ends": "06:34 AM , Aug 09"
+    },
+    "significance": "Shravana, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-08-08",
+    "name": "Kamika Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Shravana, Krishna Ekadashi",
+      "begins": "09:29 AM , Aug 08",
+      "ends": "06:34 AM , Aug 09"
+    },
+    "significance": "Shravana, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-08-08",
+    "name": "Trisparsha Mahadwadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Shravana, Krishna Ekadashi",
+      "begins": "09:29 AM , Aug 08",
+      "ends": "06:34 AM , Aug 09"
+    },
+    "significance": "Shravana, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-08-08",
+    "name": "Vaishnava Kamika Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Shravana, Krishna Ekadashi",
+      "begins": "09:29 AM , Aug 08",
+      "ends": "06:34 AM , Aug 09"
+    },
+    "significance": "Shravana, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-08-12",
+    "name": "Aadi Amavasai",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Tamil calendar"
+  },
+  {
+    "date": "2026-08-12",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Shravana, Krishna Amavasya",
+      "begins": "09:22 PM , Aug 11",
+      "ends": "06:36 PM , Aug 12"
+    },
+    "significance": "Shravana, Krishna Amavasya"
+  },
+  {
+    "date": "2026-08-12",
+    "name": "Shravana Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Shravana, Krishna Amavasya",
+      "begins": "09:22 PM , Aug 11",
+      "ends": "06:36 PM , Aug 12"
+    },
+    "significance": "Shravana, Krishna Amavasya"
+  },
+  {
+    "date": "2026-08-14",
+    "name": "Andal Jayanthi",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Tamil calendar"
+  },
+  {
+    "date": "2026-08-17",
+    "name": "Garuda Panjami",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Shravana, Shukla Panjami"
+  },
+  {
+    "date": "2026-08-21",
+    "name": "Varalakshmi Vratam",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Friday before Shravana Pournami"
+  },
+  {
+    "date": "2026-08-23",
+    "name": "Shravana Putrada Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Shravana, Shukla Ekadashi",
+      "begins": "09:30 PM , Aug 22",
+      "ends": "11:48 PM , Aug 23"
+    },
+    "significance": "Shravana, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-08-26",
+    "name": "Avani Avittam *Rigveda",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": ""
+  },
+  {
+    "date": "2026-08-26",
+    "name": "Onam",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Sun in Simha &amp; Shravana Nakshatra"
+  },
+  {
+    "date": "2026-08-27",
+    "name": "Avani Avittam *Yajurveda",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": ""
+  },
+  {
+    "date": "2026-08-27",
+    "name": "Shravana Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Shravana, Shukla Purnima",
+      "begins": "04:38 AM , Aug 27",
+      "ends": "05:18 AM , Aug 28"
+    },
+    "significance": "Shravana, Shukla Purnima"
+  },
+  {
+    "date": "2026-08-27",
+    "name": "Shravana Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Shravana, Shukla Purnima",
+      "begins": "04:38 AM , Aug 27",
+      "ends": "05:18 AM , Aug 28"
+    },
+    "significance": "Shravana, Shukla Purnima"
+  },
+  {
+    "date": "2026-08-28",
+    "name": "Gayathri Japam",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": ""
+  },
+  {
+    "date": "2026-08-31",
+    "name": "Maha Sangada Hara Chathurti",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Shravana, Krishna Sathurthi"
+  },
+  {
+    "date": "2026-09-03",
+    "name": "Astami Rohini",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-09-03",
+    "name": "Gokulastami",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Shravana, Krishna Astami"
+  },
+  {
+    "date": "2026-09-04",
+    "name": "Gokulastami",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Shravana, Krishna Astami"
+  },
+  {
+    "date": "2026-09-07",
+    "name": "Aja Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Bhadrapada, Krishna Ekadashi",
+      "begins": "02:59 PM , Sep 06",
+      "ends": "12:33 PM , Sep 07"
+    },
+    "significance": "Bhadrapada, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-09-10",
+    "name": "Bhadrapada Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Bhadrapada, Krishna Amavasya",
+      "begins": "06:03 AM , Sep 10",
+      "ends": "04:26 AM , Sep 11"
+    },
+    "significance": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+    "date": "2026-09-10",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Bhadrapada, Krishna Amavasya",
+      "begins": "06:03 AM , Sep 10",
+      "ends": "04:26 AM , Sep 11"
+    },
+    "significance": "Bhadrapada, Krishna Amavasya"
+  },
+  {
+    "date": "2026-09-12",
+    "name": "Avani Avittam *Samaveda",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": ""
+  },
+  {
+    "date": "2026-09-14",
+    "name": "Vinayagar Chathurthi",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Bhadrapada, Shukla Sathurthi"
+  },
+  {
+    "date": "2026-09-22",
+    "name": "Parsva Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Bhadrapada, Shukla Ekadashi",
+      "begins": "03:30 PM , Sep 21",
+      "ends": "05:13 PM , Sep 22"
+    },
+    "significance": "Bhadrapada, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-09-22",
+    "name": "Vishnushrinkhala Yoga Dwadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Bhadrapada, Shukla Ekadashi",
+      "begins": "03:30 PM , Sep 21",
+      "ends": "05:13 PM , Sep 22"
+    },
+    "significance": "Bhadrapada, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-09-26",
+    "name": "Bhadrapada Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Bhadrapada, Shukla Purnima",
+      "begins": "06:36 PM , Sep 25",
+      "ends": "05:48 PM , Sep 26"
+    },
+    "significance": "Bhadrapada, Shukla Purnima"
+  },
+  {
+    "date": "2026-09-26",
+    "name": "Bhadrapada Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Bhadrapada, Shukla Purnima",
+      "begins": "06:36 PM , Sep 25",
+      "ends": "05:48 PM , Sep 26"
+    },
+    "significance": "Bhadrapada, Shukla Purnima"
+  },
+  {
+    "date": "2026-09-29",
+    "name": "Maha Bharani",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Bhadrapada, Bharani Nakshatra"
+  },
+  {
+    "date": "2026-10-06",
+    "name": "Indira Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Ashwina, Krishna Ekadashi",
+      "begins": "09:37 PM , Oct 05",
+      "ends": "08:04 PM , Oct 06"
+    },
+    "significance": "Ashwina, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-10-07",
+    "name": "Magha Shraddha",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Bhadrapada, Magha Nakshatra"
+  },
+  {
+    "date": "2026-10-10",
+    "name": "Ashwina Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Ashwina, Krishna Amavasya",
+      "begins": "05:05 PM , Oct 09",
+      "ends": "04:49 PM , Oct 10"
+    },
+    "significance": "Ashwina, Krishna Amavasya"
+  },
+  {
+    "date": "2026-10-10",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Ashwina, Krishna Amavasya",
+      "begins": "05:05 PM , Oct 09",
+      "ends": "04:49 PM , Oct 10"
+    },
+    "significance": "Ashwina, Krishna Amavasya"
+  },
+  {
+    "date": "2026-10-10",
+    "name": "Mahalaya Amavasai",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Bhadrapada, Krishna Amavasai"
+  },
+  {
+    "date": "2026-10-11",
+    "name": "Navarathiri",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Ashwina, Shukla Pirathamai"
+  },
+  {
+    "date": "2026-10-19",
+    "name": "Ayutha Poojai",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Ashwina, Shukla Navami"
+  },
+  {
+    "date": "2026-10-19",
+    "name": "Saraswati Poojai",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Ashwina, Shukla Navami"
+  },
+  {
+    "date": "2026-10-20",
+    "name": "Vijaya Dashami",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Ashwina, Shukla Thasami"
+  },
+  {
+    "date": "2026-10-21",
+    "name": "Vidyarambham",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Ashwina, Shukla Thasami"
+  },
+  {
+    "date": "2026-10-22",
+    "name": "Papankusha Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Ashwina, Shukla Ekadashi",
+      "begins": "09:41 AM , Oct 21",
+      "ends": "10:17 AM , Oct 22"
+    },
+    "significance": "Ashwina, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-10-25",
+    "name": "Ashwina Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Ashwina, Shukla Purnima",
+      "begins": "06:25 AM , Oct 25",
+      "ends": "04:11 AM , Oct 26"
+    },
+    "significance": "Ashwina, Shukla Purnima"
+  },
+  {
+    "date": "2026-10-25",
+    "name": "Ashwina Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Ashwina, Shukla Purnima",
+      "begins": "06:25 AM , Oct 25",
+      "ends": "04:11 AM , Oct 26"
+    },
+    "significance": "Ashwina, Shukla Purnima"
+  },
+  {
+    "date": "2026-11-04",
+    "name": "Rama Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Kartika, Krishna Ekadashi",
+      "begins": "05:33 AM , Nov 04",
+      "ends": "05:05 AM , Nov 05"
+    },
+    "significance": "Kartika, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-11-04",
+    "name": "Vaishnava Rama Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Kartika, Krishna Ekadashi",
+      "begins": "05:33 AM , Nov 04",
+      "ends": "05:05 AM , Nov 05"
+    },
+    "significance": "Kartika, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-11-07",
+    "name": "Deepavali",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Ashwina, Krishna Sathuradasi"
+  },
+  {
+    "date": "2026-11-08",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Kartika, Krishna Amavasya",
+      "begins": "05:57 AM , Nov 08",
+      "ends": "07:01 AM , Nov 09"
+    },
+    "significance": "Kartika, Krishna Amavasya"
+  },
+  {
+    "date": "2026-11-08",
+    "name": "Kartika Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Kartika, Krishna Amavasya",
+      "begins": "05:57 AM , Nov 08",
+      "ends": "07:01 AM , Nov 09"
+    },
+    "significance": "Kartika, Krishna Amavasya"
+  },
+  {
+    "date": "2026-11-08",
+    "name": "Kedara Gowri Vratham",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Ashwina, Krishna Amavasai"
+  },
+  {
+    "date": "2026-11-08",
+    "name": "Lakshmi Puja",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Ashwina, Krishna Amavasai"
+  },
+  {
+    "date": "2026-11-15",
+    "name": "Soora Samharam",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Kartika, Shukla Shasti"
+  },
+  {
+    "date": "2026-11-20",
+    "name": "Devutthana Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Kartika, Shukla Ekadashi",
+      "begins": "01:45 AM , Nov 20",
+      "ends": "01:01 AM , Nov 21"
+    },
+    "significance": "Kartika, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-11-20",
+    "name": "Guruvayur Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Kartika, Shukla Ekadashi",
+      "begins": "01:45 AM , Nov 20",
+      "ends": "01:01 AM , Nov 21"
+    },
+    "significance": "Kartika, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-11-24",
+    "name": "Karthigai Deepam",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Solar calendar"
+  },
+  {
+    "date": "2026-11-24",
+    "name": "Kartika Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Kartika, Shukla Purnima",
+      "begins": "06:12 PM , Nov 23",
+      "ends": "02:53 PM , Nov 24"
+    },
+    "significance": "Kartika, Shukla Purnima"
+  },
+  {
+    "date": "2026-11-24",
+    "name": "Kartika Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Kartika, Shukla Purnima",
+      "begins": "06:12 PM , Nov 23",
+      "ends": "02:53 PM , Nov 24"
+    },
+    "significance": "Kartika, Shukla Purnima"
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Utpanna Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Margashirsha, Krishna Ekadashi",
+      "begins": "05:33 PM , Dec 03",
+      "ends": "06:14 PM , Dec 04"
+    },
+    "significance": "Margashirsha, Krishna Ekadashi"
+  },
+  {
+    "date": "2026-12-08",
+    "name": "Darsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Margashirsha, Krishna Amavasya",
+      "begins": "10:42 PM , Dec 07",
+      "ends": "12:51 AM , Dec 09"
+    },
+    "significance": "Margashirsha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-12-08",
+    "name": "Margashirsha Amavasya",
+    "category": "Amavasya",
+    "timings": {
+      "tithi": "Margashirsha, Krishna Amavasya",
+      "begins": "10:42 PM , Dec 07",
+      "ends": "12:51 AM , Dec 09"
+    },
+    "significance": "Margashirsha, Krishna Amavasya"
+  },
+  {
+    "date": "2026-12-14",
+    "name": "Subrahmanya Sashti",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "Margashirsha, Shukla Shasti"
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Mokshada Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Margashirsha, Shukla Ekadashi",
+      "begins": "04:39 PM , Dec 19",
+      "ends": "02:44 PM , Dec 20"
+    },
+    "significance": "Margashirsha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Vaikuntha Ekadashi",
+    "category": "Ekadashi",
+    "timings": {
+      "tithi": "Margashirsha, Shukla Ekadashi",
+      "begins": "04:39 PM , Dec 19",
+      "ends": "02:44 PM , Dec 20"
+    },
+    "significance": "Margashirsha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-12-23",
+    "name": "Margashirsha Purnima",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Margashirsha, Shukla Purnima",
+      "begins": "05:17 AM , Dec 23",
+      "ends": "01:27 AM , Dec 24"
+    },
+    "significance": "Margashirsha, Shukla Purnima"
+  },
+  {
+    "date": "2026-12-23",
+    "name": "Margashirsha Purnima Vrat",
+    "category": "Purnima",
+    "timings": {
+      "tithi": "Margashirsha, Shukla Purnima",
+      "begins": "05:17 AM , Dec 23",
+      "ends": "01:27 AM , Dec 24"
+    },
+    "significance": "Margashirsha, Shukla Purnima"
+  },
+  {
+    "date": "2026-12-24",
+    "name": "Arudra Darshan",
+    "category": "Tamil Festival",
+    "timings": {},
+    "significance": "based on Tamil calendar"
+  }
+]
