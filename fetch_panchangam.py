@@ -139,7 +139,7 @@ def fetch_chandrashtama_events(year, geoname_id="2964574"):
     events = []
     
     for month in range(1, 13):
-        url = f"https://www.drikpanchang.com/panchang/month-panchang.html?geoname-id={geoname_id}&year={year}&month={month}"
+        url = f"https://www.drikpanchang.com/panchang/month-panchang.html?date=01/{month:02d}/{year}&geoname-id={geoname_id}"
         try:
             html = fetch_html(url)
             cell_segments = html.split('data-url="/panchang/month-panchang.html?date=')
