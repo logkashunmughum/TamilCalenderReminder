@@ -551,6 +551,16 @@
   },
   {
     "date": "2026-05-31",
+    "name": "Chandrashtama",
+    "category": "Chandrashtama",
+    "timings": {
+      "tithi": "Moon in Scorpio (Vrishchika Rashi) - 8th House transit from Mesha Rashi",
+      "details": "Moon in Scorpio (Vrishchika) all day"
+    },
+    "significance": "Avoid starting new ventures, travel or major decisions. Moon in Scorpio (Vrishchika) all day."
+  },
+  {
+    "date": "2026-05-31",
     "name": "Jyeshtha Adhika Purnima",
     "category": "Purnima",
     "timings": {
@@ -559,6 +569,16 @@
       "ends": "09:44 AM , May 31"
     },
     "significance": "Jyeshtha, Shukla Purnima"
+  },
+  {
+    "date": "2026-06-01",
+    "name": "Chandrashtama",
+    "category": "Chandrashtama",
+    "timings": {
+      "tithi": "Moon in Scorpio (Vrishchika Rashi) - 8th House transit from Mesha Rashi",
+      "details": "Moon transits out of Scorpio (Vrishchika) at 14:38"
+    },
+    "significance": "Avoid starting new ventures, travel or major decisions. Moon transits out of Scorpio (Vrishchika) at 14:38."
   },
   {
     "date": "2026-06-11",
@@ -603,6 +623,36 @@
       "ends": "03:39 PM , Jun 25"
     },
     "significance": "Jyeshtha, Shukla Ekadashi"
+  },
+  {
+    "date": "2026-06-26",
+    "name": "Chandrashtama",
+    "category": "Chandrashtama",
+    "timings": {
+      "tithi": "Moon in Scorpio (Vrishchika Rashi) - 8th House transit from Mesha Rashi",
+      "details": "Moon transits into Scorpio (Vrishchika) at 08:03"
+    },
+    "significance": "Avoid starting new ventures, travel or major decisions. Moon transits into Scorpio (Vrishchika) at 08:03."
+  },
+  {
+    "date": "2026-06-27",
+    "name": "Chandrashtama",
+    "category": "Chandrashtama",
+    "timings": {
+      "tithi": "Moon in Scorpio (Vrishchika Rashi) - 8th House transit from Mesha Rashi",
+      "details": "Moon in Scorpio (Vrishchika) all day"
+    },
+    "significance": "Avoid starting new ventures, travel or major decisions. Moon in Scorpio (Vrishchika) all day."
+  },
+  {
+    "date": "2026-06-28",
+    "name": "Chandrashtama",
+    "category": "Chandrashtama",
+    "timings": {
+      "tithi": "Moon in Scorpio (Vrishchika Rashi) - 8th House transit from Mesha Rashi",
+      "details": "Moon transits out of Scorpio (Vrishchika) at 20:38"
+    },
+    "significance": "Avoid starting new ventures, travel or major decisions. Moon transits out of Scorpio (Vrishchika) at 20:38."
   },
   {
     "date": "2026-06-29",

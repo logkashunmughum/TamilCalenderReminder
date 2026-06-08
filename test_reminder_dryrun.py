@@ -14,15 +14,16 @@ def test_dry_run():
 
     print(f"Loaded {len(events)} events for dry-run testing.")
     
-    # We will choose a few test dates:
+    # We will choose test dates:
     # 1. 2026-01-14 (Pongal & Shattila Ekadashi)
-    # 2. 2026-01-11 (3 days before Pongal/Shattila Ekadashi)
-    # 3. 2026-01-13 (1 day before Pongal/Shattila Ekadashi, and Bhogi Pandigai itself)
+    # 2. 2026-06-27 (Chandrashtama - Moon in Scorpio)
+    # 3. 2026-06-24 (3 days before Chandrashtama starts on 2026-06-27)
     
     test_dates = [
         ("2026-01-11", "3 Days Before Pongal / Shattila Ekadashi"),
-        ("2026-01-13", "1 Day Before Pongal (Bhogi Pandigai day)"),
-        ("2026-01-14", "Day of Pongal & Shattila Ekadashi")
+        ("2026-06-24", "3 Days Before Scorpio Moon transit (Chandrashtama warning)"),
+        ("2026-06-26", "1 Day Before Scorpio Moon transit / Entering Scorpio today"),
+        ("2026-06-27", "Day of Scorpio Moon transit (Chandrashtama)")
     ]
     
     for date_str, desc in test_dates:
@@ -46,6 +47,8 @@ def test_dry_run():
             # 3 days before
             if ev_date == three_days_str:
                 alert_type = "🔴 *Fasting/Festival in 3 Days (Preparation Alert)*"
+                if ev['category'] == 'Chandrashtama':
+                    alert_type = "🔴 *Chandrashtama in 3 Days (Caution)*"
                 msg = format_message(ev, alert_type, "3 days")
                 print(f"🔔 ALERT TRIGGERED FOR EVENT IN 3 DAYS: {ev['name']}")
                 print(msg)
@@ -55,6 +58,8 @@ def test_dry_run():
             # Tomorrow
             elif ev_date == tomorrow_str:
                 alert_type = "🟡 *Fasting/Festival Tomorrow (Reminder)*"
+                if ev['category'] == 'Chandrashtama':
+                    alert_type = "🟡 *Chandrashtama Tomorrow (Caution)*"
                 msg = format_message(ev, alert_type, "tomorrow")
                 print(f"🔔 ALERT TRIGGERED FOR EVENT TOMORROW: {ev['name']}")
                 print(msg)
@@ -64,6 +69,8 @@ def test_dry_run():
             # Today
             elif ev_date == today_str:
                 alert_type = "🟢 *Fasting/Festival TODAY (Observance)*"
+                if ev['category'] == 'Chandrashtama':
+                    alert_type = "🟢 *Chandrashtama TODAY (Caution)*"
                 msg = format_message(ev, alert_type, "today")
                 print(f"🔔 ALERT TRIGGERED FOR EVENT TODAY: {ev['name']}")
                 print(msg)

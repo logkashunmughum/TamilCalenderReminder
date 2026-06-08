@@ -128,10 +128,82 @@ def parse_tamil_calendar_page(html):
             
     return events
 
+def fetch_chandrashtama_events(year, geoname_id="2964574"):
+    """
+    Fetches daily Moon sign transits for the specified year and calculates
+    Chandrashtama dates for Mesha Rashi (which includes Ashwini and Bharani stars).
+    Chandrashtama is active when the Moon is transiting Scorpio (Vrishchika Rashi),
+    which is the 8th house from Mesha Rashi.
+    """
+    print(f"Fetching Chandrashtama dates (Mesha Rashi - Ashwini & Bharani) for year {year}...", flush=True)
+    events = []
+    
+    for month in range(1, 13):
+        url = f"https://www.drikpanchang.com/panchang/month-panchang.html?geoname-id={geoname_id}&year={year}&month={month}"
+        try:
+            html = fetch_html(url)
+            cell_segments = html.split('data-url="/panchang/month-panchang.html?date=')
+            
+            for segment in cell_segments[1:]:
+                # Extract date (Format: DD/MM/YYYY)
+                date_match = re.match(r'^(\d{2})/(\d{2})/(\d{4})', segment)
+                if not date_match:
+                    continue
+                day_str, month_str, year_str = date_match.groups()
+                date_formatted = f"{year_str}-{month_str}-{day_str}"
+                
+                # Ignore prev/next month buffer cells
+                if int(month_str) != month or int(year_str) != int(year):
+                    continue
+                
+                # Extract daily moon sign info
+                timing_pos = segment.find('dpMoonTiming')
+                if timing_pos != -1:
+                    start_tag = segment.find('>', timing_pos)
+                    end_div = segment.find('</div>', start_tag)
+                    if start_tag != -1 and end_div != -1:
+                        raw_text = segment[start_tag + 1 : end_div]
+                        clean_text = re.sub(r'<[^>]+>', ' ', raw_text)
+                        moon_sign_info = ' '.join(clean_text.split()).strip()
+                        
+                        is_chandrashtama = False
+                        detail_msg = ""
+                        
+                        # 1. Starts/is in Vrishchika (Scorpio)
+                        if moon_sign_info.lower().startswith('vrishchika'):
+                            is_chandrashtama = True
+                            if ' ' in moon_sign_info:
+                                time_part = moon_sign_info.split(' ')[1]
+                                detail_msg = f"Moon transits out of Scorpio (Vrishchika) at {time_part}"
+                            else:
+                                detail_msg = "Moon in Scorpio (Vrishchika) all day"
+                        # 2. Transits into Vrishchika from Tula (Libra)
+                        elif moon_sign_info.lower().startswith('tula') and ' ' in moon_sign_info:
+                            is_chandrashtama = True
+                            time_part = moon_sign_info.split(' ')[1]
+                            detail_msg = f"Moon transits into Scorpio (Vrishchika) at {time_part}"
+                            
+                        if is_chandrashtama:
+                            events.append({
+                                'date': date_formatted,
+                                'name': 'Chandrashtama',
+                                'category': 'Chandrashtama',
+                                'timings': {
+                                    'tithi': 'Moon in Scorpio (Vrishchika Rashi) - 8th House transit from Mesha Rashi',
+                                    'details': detail_msg
+                                },
+                                'significance': f"Avoid starting new ventures, travel or major decisions. {detail_msg}."
+                            })
+        except Exception as e:
+            print(f"Error fetching Chandrashtama for month {month}: {e}", file=sys.stderr)
+            
+    print(f"Loaded {len(events)} Chandrashtama days.", flush=True)
+    return events
+
 def fetch_all_events(year, geoname_id="2964574"):
     """
-    Fetches and parses all Amavasai, Pournami, Ekadasi, and major Tamil festivals
-    for the specified year and geoname_id (Dublin by default).
+    Fetches and parses all Amavasai, Pournami, Ekadasi, Chandrashtama,
+    and major Tamil festivals for the specified year and location.
     """
     all_events = []
     
@@ -179,11 +251,17 @@ def fetch_all_events(year, geoname_id="2964574"):
     except Exception as e:
         print(f"Error loading Tamil calendar: {e}", file=sys.stderr)
         
+    # 5. Chandrashtama dates (Mesha Rashi - Ashwini & Bharani)
+    try:
+        chandrashtama_events = fetch_chandrashtama_events(year, geoname_id)
+        all_events.extend(chandrashtama_events)
+    except Exception as e:
+        print(f"Error loading Chandrashtama: {e}", file=sys.stderr)
+        
     # De-duplicate events by (date, name)
     unique_events = {}
     for ev in all_events:
         key = (ev['date'], ev['name'])
-        # If we have timings (e.g. from Ekadashi/Amavasya pages) and the existing one does not, replace it
         if key not in unique_events or (ev.get('timings') and not unique_events[key].get('timings')):
             unique_events[key] = ev
             

@@ -20,8 +20,11 @@ def load_or_fetch_events():
                     # Check the year of the first event
                     first_event_date = events[0].get('date', '')
                     if first_event_date.startswith(str(current_year)):
-                        should_fetch = False
-                        return events
+                        # Double-check if we have any Chandrashtama events in the cached file
+                        has_chandrashtama = any(e.get('category') == 'Chandrashtama' for e in events)
+                        if has_chandrashtama:
+                            should_fetch = False
+                            return events
         except Exception as e:
             print(f"Error reading {events_file}: {e}", file=sys.stderr)
             
@@ -56,6 +59,8 @@ def format_message(event, alert_type, alert_days_str):
     
     # Emoji selection based on category
     category_emoji = "🕉️"
+    closing = "Have a blessed day!"
+    
     if category == "Ekadashi":
         category_emoji = "🥬"
     elif category == "Amavasya":
@@ -64,14 +69,19 @@ def format_message(event, alert_type, alert_days_str):
         category_emoji = "🌕"
     elif category == "Tamil Festival":
         category_emoji = "🎉"
+    elif category == "Chandrashtama":
+        category_emoji = "⚠️"
+        closing = "Take care and stay positive!"
         
     timings_str = ""
-    if timings and ('begins' in timings or 'ends' in timings):
+    if timings and ('begins' in timings or 'ends' in timings or 'details' in timings):
         timings_str = "\n⏰ *Dublin Timings:*"
         if 'begins' in timings:
             timings_str += f"\n• Begins: {timings['begins']}"
         if 'ends' in timings:
             timings_str += f"\n• Ends: {timings['ends']}"
+        if 'details' in timings:
+            timings_str += f"\n• Info: {timings['details']}"
         timings_str += "\n"
         
     significance_str = ""
@@ -85,7 +95,7 @@ def format_message(event, alert_type, alert_days_str):
         f"🗓️ *Observance Date:* {pretty_date} ({weekday})\n"
         f"{significance_str}"
         f"{timings_str}\n"
-        f"🕉️ *Have a blessed day!*"
+        f"🕉️ *{closing}*"
     )
     
     return message
@@ -152,6 +162,9 @@ def check_and_send_reminders():
         # 1. 3 Days Before
         if ev_date == three_days_str:
             alert_type = "🔴 *Fasting/Festival in 3 Days (Preparation Alert)*"
+            # For Chandrashtama, we can modify the alert text to be warning-focused
+            if ev['category'] == 'Chandrashtama':
+                alert_type = "🔴 *Chandrashtama in 3 Days (Caution)*"
             msg = format_message(ev, alert_type, "3 days")
             if send_whatsapp(msg):
                 alerts_sent += 1
@@ -159,6 +172,8 @@ def check_and_send_reminders():
         # 2. Tomorrow (1 Day Before)
         elif ev_date == tomorrow_str:
             alert_type = "🟡 *Fasting/Festival Tomorrow (Reminder)*"
+            if ev['category'] == 'Chandrashtama':
+                alert_type = "🟡 *Chandrashtama Tomorrow (Caution)*"
             msg = format_message(ev, alert_type, "tomorrow")
             if send_whatsapp(msg):
                 alerts_sent += 1
@@ -166,6 +181,8 @@ def check_and_send_reminders():
         # 3. Today (Day of)
         elif ev_date == today_str:
             alert_type = "🟢 *Fasting/Festival TODAY (Observance)*"
+            if ev['category'] == 'Chandrashtama':
+                alert_type = "🟢 *Chandrashtama TODAY (Caution)*"
             msg = format_message(ev, alert_type, "today")
             if send_whatsapp(msg):
                 alerts_sent += 1
